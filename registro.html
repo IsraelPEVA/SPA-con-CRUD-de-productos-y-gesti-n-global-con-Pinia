@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Registro - AutoStyle MX</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <nav>
+    <ul>
+      <li><a href="index.html">Inicio</a></li>
+      <li><a href="registro.html">Registro</a></li>
+      <li><a href="quienes.html">Quiénes somos</a></li>
+      <li><a href="catalogo.html">Catálogo</a></li>
+      <li><a href="carrito.html">Carrito</a></li>
+      <li><a href="busqueda.html">Búsqueda</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <h2>Registro de usuario</h2>
+    <p>Para comprar un auto, ropa o accesorio en <strong>AutoStyle MX</strong>, por favor regístrate:</p>
+
+    <form id="form-registro" novalidate>
+      <label for="nombre">
+        Nombre completo:
+        <input type="text" name="nombre" id="nombre" required>
+      </label>
+
+      <label for="email">
+        Correo electrónico:
+        <input type="email" name="email" id="email" required>
+      </label>
+
+      <label for="password">
+        Contraseña:
+        <input type="password" name="password" id="password" required minlength="6">
+      </label>
+
+      <label for="nacimiento">
+        Fecha de nacimiento:
+        <input type="date" name="nacimiento" id="nacimiento" required>
+      </label>
+
+      <label for="telefono">
+        Teléfono:
+        <input type="tel" name="telefono" id="telefono" required pattern="[0-9]{10}" maxlength="10" placeholder="Ej: 5512345678">
+      </label>
+
+      <label for="acepta">
+        <input type="checkbox" id="acepta"> Acepto términos y condiciones
+      </label>
+
+      <button id="btn-enviar" type="submit" disabled>Registrar</button>
+    </form>
+
+    <p id="registro-mensaje" aria-live="polite"></p>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 AutoStyle MX</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
